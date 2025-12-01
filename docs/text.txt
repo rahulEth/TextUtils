@@ -1,0 +1,12 @@
+
+use htmlFor instead of for 
+use className instead of class 
+tab index to tabIndex
+babel complete jx to proper js
+
+props: 
+PropsType: tell about props type
+defaultProps: default value of passed props
+
+hooks:
+useState:
